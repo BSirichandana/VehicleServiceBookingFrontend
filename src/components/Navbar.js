@@ -97,9 +97,9 @@ function Navbar({ isAuthenticated, onLogout }) {
                     <li className="nav-item">
                       <Link className="nav-link" to="/vehicles">My Vehicles</Link>
                     </li>
-                    {/* <li className="nav-item">
+                    <li className="nav-item">
                       <Link className="nav-link" to="/my-bookings">My Bookings</Link>
-                    </li> */}
+                    </li>
                     <li className="nav-item">
                       <Link className="nav-link" to="/book-service">Book Service</Link>
                     </li>
